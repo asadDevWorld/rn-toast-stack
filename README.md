@@ -2,7 +2,11 @@
 
 Stacked toast notifications for React Native. Call `toast.success('Saved')` from anywhere, including outside React. Toasts stack like cards at the top or bottom of the screen, fan out on tap, swipe away, pause their timers while you look at them, and a promise toast turns from a spinner into the result in place. Everything animates on the UI thread with Reanimated and Gesture Handler.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/a36d61a0-59bd-4356-827a-e312972584e9
+
+
 
 _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
 
