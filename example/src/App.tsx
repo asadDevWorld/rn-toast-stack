@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { ToastProvider, type ToastPosition } from 'rn-toast-stack';
+import { ToastProvider, type ToastPosition } from '@asaddevworld/toast-stack';
 import { Home } from './Home';
 
 export default function App() {
