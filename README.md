@@ -6,11 +6,11 @@ Stacked toast notifications for React Native. Call `toast.success('Saved')` from
 
 
 
-https://github.com/user-attachments/assets/a36d61a0-59bd-4356-827a-e312972584e9
+<a href="https://github.com/asadDevWorld/rn-toast-stack/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-toast-stack/main/docs/demo.gif" width="300" alt="rn-toast-stack demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 
