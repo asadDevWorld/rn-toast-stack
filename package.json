@@ -1,5 +1,5 @@
 {
-  "name": "rn-toast-stack",
+  "name": "@asaddevworld/toast-stack",
   "version": "0.1.0",
   "description": "Stacked toast notifications for React Native: imperative API, promise toasts, swipe to dismiss, card-stack animation",
   "main": "./lib/module/index.js",
@@ -63,7 +63,8 @@
   },
   "homepage": "https://github.com/asadDevWorld/rn-toast-stack#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
