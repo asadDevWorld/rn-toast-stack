@@ -1,6 +1,10 @@
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { toast, useToasts, type ToastPosition } from '@asaddevworld/toast-stack';
+import {
+  toast,
+  useToasts,
+  type ToastPosition,
+} from '@asaddevworld/toast-stack';
 
 const colors = {
   bg: '#0F1115',
